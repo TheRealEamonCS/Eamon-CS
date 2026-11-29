@@ -84,7 +84,20 @@ namespace EamonMH.Game.Menus.ActionMenus
 				{
 					helper.Record = fileset01;
 
+					if (!string.IsNullOrWhiteSpace(fileset01.ModuleFileName) && !fileset01.ModuleFileName.Equals("NONE", StringComparison.OrdinalIgnoreCase))
+					{
+						gDatabase.LoadModules(gEngine.Path.Combine(fileset01.WorkDir, fileset01.ModuleFileName), true, false);
+
+						var module = gDatabase.ModuleTable.Records.FirstOrDefault();
+
+						helper.Difficulty = module != null ? gEngine.CloneInstance(module.Difficulty) : gEngine.UnratedName;
+
+						gDatabase.FreeModules();
+					}
+
 					helper.ListRecord(false, false, false, false, false, false);
+
+					helper.Difficulty = null;
 
 					nlFlag = true;
 

@@ -51,6 +51,7 @@
     <TrimmerRootAssembly Include="$(OutputPath)TheTrainingGround.dll" RootMode="All" />
     <TrimmerRootAssembly Include="$(OutputPath)TheVileGrimoireOfJaldial.dll" RootMode="All" />
     <TrimmerRootAssembly Include="$(OutputPath)TheWayfarersInn.dll" RootMode="All" />
+    <TrimmerRootAssembly Include="$(OutputPath)TheZyphurRiverventure.dll" RootMode="All" />
     <TrimmerRootAssembly Include="$(OutputPath)WrenholdsSecretVigil.dll" RootMode="All" />
     <TrimmerRootAssembly Include="$(OutputPath)EamonDD.dll" RootMode="All" />
     <TrimmerRootAssembly Include="$(OutputPath)EamonMH.dll" RootMode="All" />
@@ -138,6 +139,7 @@
       xcopy "$(TargetDir)TheTrainingGround.*" "$(TargetDir)..\EamonPM.Android\Assets\System\Bin" /I /S /Y
       xcopy "$(TargetDir)TheVileGrimoireOfJaldial.*" "$(TargetDir)..\EamonPM.Android\Assets\System\Bin" /I /S /Y
       xcopy "$(TargetDir)TheWayfarersInn.*" "$(TargetDir)..\EamonPM.Android\Assets\System\Bin" /I /S /Y
+      xcopy "$(TargetDir)TheZyphurRiverventure.*" "$(TargetDir)..\EamonPM.Android\Assets\System\Bin" /I /S /Y
       xcopy "$(TargetDir)WrenholdsSecretVigil.*" "$(TargetDir)..\EamonPM.Android\Assets\System\Bin" /I /S /Y
       xcopy "$(TargetDir)EamonDD.*" "$(TargetDir)..\EamonPM.Android\Assets\System\Bin" /I /S /Y
       xcopy "$(TargetDir)EamonMH.*" "$(TargetDir)..\EamonPM.Android\Assets\System\Bin" /I /S /Y
@@ -167,6 +169,7 @@
       xcopy "$(TargetDir)..\..\Adventures\TheTrainingGround\*.DAT" "$(TargetDir)..\EamonPM.Android\Assets\Adventures\TheTrainingGround" /I /S /Y
       xcopy "$(TargetDir)..\..\Adventures\TheVileGrimoireOfJaldial\*.DAT" "$(TargetDir)..\EamonPM.Android\Assets\Adventures\TheVileGrimoireOfJaldial" /I /S /Y
       xcopy "$(TargetDir)..\..\Adventures\TheWayfarersInn\*.DAT" "$(TargetDir)..\EamonPM.Android\Assets\Adventures\TheWayfarersInn" /I /S /Y
+      xcopy "$(TargetDir)..\..\Adventures\TheZyphurRiverventure\*.DAT" "$(TargetDir)..\EamonPM.Android\Assets\Adventures\TheZyphurRiverventure" /I /S /Y
       xcopy "$(TargetDir)..\..\Adventures\WrenholdsSecretVigil\*.DAT" "$(TargetDir)..\EamonPM.Android\Assets\Adventures\WrenholdsSecretVigil" /I /S /Y
     </PreBuildEvent>
   </PropertyGroup>

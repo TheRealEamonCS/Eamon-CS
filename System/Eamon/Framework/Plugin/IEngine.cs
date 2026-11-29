@@ -131,6 +131,11 @@ namespace Eamon.Framework.Plugin
 		int ModSerialNumLen { get; }
 
 		/// <summary>
+		/// Gets the maximum length of a <see cref="IModule">Module</see> <see cref="IModule.Difficulty">Difficulty</see>.
+		/// </summary>
+		int ModDifficultyLen { get; }
+
+		/// <summary>
 		/// Gets the maximum length of a <see cref="IMonster">Monster</see> <see cref="IGameBase.Name">Name</see>.
 		/// </summary>
 		int MonNameLen { get; }
@@ -798,6 +803,11 @@ namespace Eamon.Framework.Plugin
 		/// Gets or sets a generic string representing an unknown name (e.g., "???").
 		/// </summary>
 		string UnknownName { get; set; }
+
+		/// <summary>
+		/// Gets or sets a generic string representing an unrated name (e.g., "Unrated").
+		/// </summary>
+		string UnratedName { get; set; }
 
 		#endregion
 

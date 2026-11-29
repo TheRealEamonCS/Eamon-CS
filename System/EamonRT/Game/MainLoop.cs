@@ -12,6 +12,7 @@ using Eamon.Framework.Primitive.Enums;
 using Eamon.Game.Attributes;
 using EamonRT.Framework;
 using EamonRT.Framework.Commands;
+using EamonRT.Framework.Primitive.Enums;
 using static EamonRT.Game.Plugin.Globals;
 
 namespace EamonRT.Game
@@ -86,11 +87,14 @@ namespace EamonRT.Game
 
 		public virtual void Execute()
 		{
-			gOut.WriteLine("{0}{1}{0}", Environment.NewLine, gEngine.LineSep);
+			if (gEngine.IntroStory.StoryType == IntroStoryType.Beginners)
+			{
+				gOut.WriteLine("{0}{1}{0}", Environment.NewLine, gEngine.LineSep);
 
-			gEngine.PrintWakingUpMonsters();
+				gEngine.PrintWakingUpMonsters();
 
-			gEngine.Thread.Sleep(3000);
+				gEngine.Thread.Sleep(3000);
+			}
 
 			gOut.WriteLine("{0}{1}{0}", Environment.NewLine, gEngine.LineSep);
 

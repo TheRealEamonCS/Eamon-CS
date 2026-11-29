@@ -259,11 +259,11 @@ namespace TheDeepCanyon.Game.Components
 
 						var spellValues = EnumUtil.GetValues<Spell>();
 
-						foreach (var spell in spellValues)
+						foreach (var sv in spellValues)
 						{
-							gCharacter.SetSpellAbility(spell, 0);
+							gCharacter.SetSpellAbility(sv, 0);
 
-							gGameState.SetSa(spell, 0);
+							gGameState.SetSa(sv, 0);
 						}
 					}
 					else

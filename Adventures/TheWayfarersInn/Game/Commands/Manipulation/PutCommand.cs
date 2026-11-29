@@ -160,6 +160,11 @@ namespace TheWayfarersInn.Game.Commands
 			{
 				if (DobjArtifact.IsCarriedByMonster(gCharMonster))
 				{
+					if (gGameState.Ls == DobjArtifact.Uid)
+					{
+						gEngine.LightOut(DobjArtifact);
+					}
+
 					gOut.EnableOutput = false;
 
 					gEngine.CurrState = gEngine.CreateInstance<IDropCommand>(x =>

@@ -22,6 +22,12 @@ namespace Eamon.Game.Helpers
 	{
 		#region Public Properties
 
+		#region Interface IFilesetHelper
+
+		public virtual string Difficulty { get; set; }
+
+		#endregion
+
 		/// <summary></summary>
 		public virtual Regex WorkDirRegex { get; set; }
 
@@ -397,6 +403,10 @@ namespace Eamon.Game.Helpers
 
 					gOut.Write("{0}{1}{2}", Environment.NewLine, gEngine.BuildPrompt(27, '.', listNum, GetPrintedName("Uid"), null), Record.Uid);
 				}
+			}
+			else if (!string.IsNullOrWhiteSpace(Difficulty))        // Note: FsNameLen hardcoded as -40
+			{
+				gOut.Write("{0}{1,3}. {2,-40} [{3}]", Environment.NewLine, Record.Uid, Record.Name, Difficulty);
 			}
 			else
 			{

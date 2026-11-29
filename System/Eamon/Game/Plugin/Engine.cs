@@ -76,6 +76,8 @@ namespace Eamon.Game.Plugin
 
 		public virtual int ModSerialNumLen { get; protected set; } = 3;
 
+		public virtual int ModDifficultyLen { get; protected set; } = 30;
+
 		public virtual int MonNameLen { get; protected set; } = 40;
 
 		public virtual int MonStateDescLen { get; protected set; } = 64;
@@ -357,6 +359,8 @@ namespace Eamon.Game.Plugin
 		public virtual string[] Articles { get; set; }
 
 		public virtual string UnknownName { get; set; }
+
+		public virtual string UnratedName { get; set; }
 
 		/// <summary></summary>
 		public virtual Random Rand { get; set; }
@@ -6772,6 +6776,8 @@ namespace Eamon.Game.Plugin
 			};
 
 			UnknownName = "???";
+
+			UnratedName = "Unrated";
 
 			Rand = new Random();
 

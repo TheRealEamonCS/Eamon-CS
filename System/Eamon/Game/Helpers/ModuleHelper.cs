@@ -68,6 +68,13 @@ namespace Eamon.Game.Helpers
 
 		/// <summary></summary>
 		/// <returns></returns>
+		public virtual string GetPrintedNameDifficulty()
+		{
+			return "Difficulty";
+		}
+
+		/// <summary></summary>
+		/// <returns></returns>
 		public virtual string GetPrintedNameLastMod()
 		{
 			return "Last Modified";
@@ -183,6 +190,18 @@ namespace Eamon.Game.Helpers
 		public virtual bool ValidateSerialNum()
 		{
 			return string.IsNullOrWhiteSpace(Record.SerialNum) == false && Record.SerialNum.Length <= gEngine.ModSerialNumLen;
+		}
+
+		/// <summary></summary>
+		/// <returns></returns>
+		public virtual bool ValidateDifficulty()
+		{
+			if (string.IsNullOrWhiteSpace(Record.Difficulty))
+			{
+				Record.Difficulty = gEngine.UnratedName;
+			}
+
+			return string.IsNullOrWhiteSpace(Record.Difficulty) == false && Record.Difficulty.Length <= gEngine.ModDifficultyLen;
 		}
 
 		/// <summary></summary>
@@ -350,6 +369,14 @@ namespace Eamon.Game.Helpers
 		}
 
 		/// <summary></summary>
+		public virtual void PrintDescDifficulty()
+		{
+			var fullDesc = "Enter the difficulty of the adventure, a subjective rating indicating which characters should adventure there.";
+
+			gEngine.AppendFieldDesc(FieldDesc, Buf01, fullDesc, null);
+		}
+
+		/// <summary></summary>
 		public virtual void PrintDescIntroStory()
 		{
 			var fullDesc = "Enter the Effect Uid of the introduction story for the Module." + Environment.NewLine + Environment.NewLine + "You can link multiple Effects together to create an extended story segment.";
@@ -456,6 +483,17 @@ namespace Eamon.Game.Helpers
 				var listNum = NumberFields ? ListNum++ : 0;
 
 				gOut.Write("{0}{1}{2}", Environment.NewLine, gEngine.BuildPrompt(27, '.', listNum, GetPrintedName("SerialNum"), null), Record.SerialNum);
+			}
+		}
+
+		/// <summary></summary>
+		public virtual void ListDifficulty()
+		{
+			if (FullDetail)
+			{
+				var listNum = NumberFields ? ListNum++ : 0;
+
+				gOut.Write("{0}{1}{2}", Environment.NewLine, gEngine.BuildPrompt(27, '.', listNum, GetPrintedName("Difficulty"), null), Record.Difficulty);
 			}
 		}
 
@@ -750,6 +788,38 @@ namespace Eamon.Game.Helpers
 				Record.SerialNum = Buf.Trim().ToString();
 
 				if (ValidateField("SerialNum"))
+				{
+					break;
+				}
+
+				fieldDesc = FieldDesc.Brief;
+			}
+
+			gOut.Print("{0}", gEngine.LineSep);
+		}
+
+		/// <summary></summary>
+		public virtual void InputDifficulty()
+		{
+			var fieldDesc = FieldDesc;
+
+			var difficulty = Record.Difficulty;
+
+			while (true)
+			{
+				Buf.SetFormat(EditRec ? "{0}" : "", difficulty);
+
+				PrintFieldDesc("Difficulty", EditRec, EditField, fieldDesc);
+
+				gOut.Write("{0}{1}", Environment.NewLine, gEngine.BuildPrompt(27, '\0', 0, GetPrintedName("Difficulty"), "Moderate"));
+
+				var rc = gEngine.In.ReadField(Buf, gEngine.ModDifficultyLen, null, '_', '\0', true, "Moderate", null, gEngine.IsCharAlpha, null);
+
+				Debug.Assert(gEngine.IsSuccess(rc));
+
+				Record.Difficulty = Buf.Trim().ToString();
+
+				if (ValidateField("Difficulty"))
 				{
 					break;
 				}

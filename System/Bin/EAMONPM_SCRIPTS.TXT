@@ -31,6 +31,7 @@ EamonDD|EditTheTowerOfEamon.psh|-pfn|EamonRT.dll|-wd|..\..\Adventures\TheTowerOf
 EamonDD|EditTheTrainingGround.psh|-pfn|TheTrainingGround.dll|-wd|..\..\Adventures\TheTrainingGround|-la|-rge
 EamonDD|EditTheVileGrimoireOfJaldial.psh|-pfn|TheVileGrimoireOfJaldial.dll|-wd|..\..\Adventures\TheVileGrimoireOfJaldial|-la|-rge
 EamonDD|EditTheWayfarersInn.psh|-pfn|TheWayfarersInn.dll|-wd|..\..\Adventures\TheWayfarersInn|-la|-rge
+EamonDD|EditTheZyphurRiverventure.psh|-pfn|TheZyphurRiverventure.dll|-wd|..\..\Adventures\TheZyphurRiverventure|-la|-rge
 EamonDD|EditWrenholdsSecretVigil.psh|-pfn|WrenholdsSecretVigil.dll|-wd|..\..\Adventures\WrenholdsSecretVigil|-la|-rge
 EamonMH|EnterMainHallUsingAdventures.psh|-pfn|EamonMH.dll|-fsfn|ADVENTURES.DAT
 EamonMH|EnterMainHallUsingCatalog.psh|-pfn|EamonMH.dll|-fsfn|CATALOG.DAT
@@ -56,4 +57,5 @@ EamonRT|ResumeTheTowerOfEamon.psh|-pfn|EamonRT.dll|-wd|..\..\Adventures\TheTower
 EamonRT|ResumeTheTrainingGround.psh|-pfn|TheTrainingGround.dll|-wd|..\..\Adventures\TheTrainingGround
 EamonRT|ResumeTheVileGrimoireOfJaldial.psh|-pfn|TheVileGrimoireOfJaldial.dll|-wd|..\..\Adventures\TheVileGrimoireOfJaldial
 EamonRT|ResumeTheWayfarersInn.psh|-pfn|TheWayfarersInn.dll|-wd|..\..\Adventures\TheWayfarersInn
+EamonRT|ResumeTheZyphurRiverventure.psh|-pfn|TheZyphurRiverventure.dll|-wd|..\..\Adventures\TheZyphurRiverventure
 EamonRT|ResumeWrenholdsSecretVigil.psh|-pfn|WrenholdsSecretVigil.dll|-wd|..\..\Adventures\WrenholdsSecretVigil

@@ -10,6 +10,7 @@ namespace Eamon.Framework.Helpers
 	/// <summary></summary>
 	public interface IFilesetHelper : IHelper<IFileset>
 	{
-
+		/// <summary></summary>
+		string Difficulty { get; set; }
 	}
 }

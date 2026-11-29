@@ -28,6 +28,9 @@ namespace Eamon.Game
 		[FieldName(660)]
 		public virtual string SerialNum { get; set; }
 
+		[FieldName(670)]
+		public virtual string Difficulty { get; set; }
+
 		[FieldName(680)]
 		public virtual DateTime LastMod { get; set; }
 
@@ -96,10 +99,11 @@ namespace Eamon.Game
 				Name,
 				Author);
 
-			buf.AppendFormat("{0}Serial Number:  {1}{0}Volume  Label:  {2}{0}Last Modified:  {3}{0}{0}",
+			buf.AppendFormat("{0}Serial Number:  {1}{0}Volume  Label:  {2}{0}Difficulty:  {3}{0}Last Modified:  {4}{0}{0}",
 				Environment.NewLine,
 				SerialNum,
 				VolLabel,
+				Difficulty,
 				LastMod.ToString("MM/dd/yyyy HH:mm:ss"));
 
 			buf.AppendFormat("{0}{1}", Desc, Environment.NewLine);

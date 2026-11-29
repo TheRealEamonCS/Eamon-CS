@@ -32,6 +32,11 @@ namespace Eamon.Framework
 		string SerialNum { get; set; }
 
 		/// <summary>
+		/// Gets or sets the difficulty for this adventure.
+		/// </summary>
+		string Difficulty { get; set; }
+
+		/// <summary>
 		/// Gets or sets the last date this adventure was modified; this is updated by the EamonDD game editor.
 		/// </summary>
 		DateTime LastMod { get; set; }
