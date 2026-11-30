@@ -68,7 +68,7 @@ namespace TheZyphurRiverventure.Game
 
 							break;
 
-						case 6:		// Ball and chain
+						case 6:		// Chain flail
 
 							GeneralWeapon.Field4 = IsCarriedByMonsterUid(12) ? 4 : 3;
 
