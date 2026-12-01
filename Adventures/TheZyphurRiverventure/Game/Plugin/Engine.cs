@@ -116,7 +116,7 @@ namespace TheZyphurRiverventure.Game.Plugin
 			var synonyms = new Dictionary<long, string[]>()
 			{
 				{ 1, new string[] { "sword" } },
-				{ 6, new string[] { "chain mace", "flail", "mace" } },
+				{ 6, new string[] { "flail" } },
 				{ 7, new string[] { "odd shaped stone", "odd stone", "stone", "rock", "rock monster", "jewel" } },
 				{ 8, new string[] { "blue potion", "bottle", "potion" } },
 				{ 9, new string[] { "red potion", "bottle", "potion" } },

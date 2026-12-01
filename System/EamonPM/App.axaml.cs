@@ -71,7 +71,7 @@ namespace EamonPM
 
 		public static Func<char, bool> InputTermCharFunc { get; set; }
 
-		public static string BuildGuid = "F42D3E85-013C-41AF-BA63-CD645DDE2F40";
+		public static string BuildGuid = "7E1CCCD8-9F40-4BD0-955C-B3A68577955C";
 
 		public static string ProgramName { get; set; }
 
